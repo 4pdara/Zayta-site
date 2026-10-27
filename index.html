@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#202422" />
+    <title>זיתא — עולם של תורה, מרחב אחד ללימוד</title>
+    <meta
+      name="description"
+      content="הכירו את זיתא דרך צילומים אמיתיים של הממשק המקומי בפיתוח: ספרייה, קריאה, חיפוש וזמני היום, במחשב ובנייד. תצוגת היכרות להמחשה, לא רשימת יכולות סופית או אישור זמינות."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="he_IL" />
+    <meta property="og:title" content="זיתא — עולם של תורה, מרחב אחד ללימוד" />
+    <meta
+      property="og:description"
+      content="מהשאלה אל הספר. מהספר אל המקור. צילומים של הממשק האמיתי של זיתא בגרסה המקומית בפיתוח."
+    />
+    <meta property="og:url" content="https://4pdara.github.io/Zayta-site/" />
+    <meta
+      property="og:image"
+      content="https://4pdara.github.io/Zayta-site/assets/zayta-approved.png"
+    />
+    <meta property="og:image:width" content="1774" />
+    <meta property="og:image:height" content="887" />
+    <meta property="og:image:alt" content="זיתא — שלוש שדרות ספרים וענף זית" />
+    <link rel="canonical" href="https://4pdara.github.io/Zayta-site/" />
+    <link rel="icon" type="image/png" href="./assets/zayta-icon.png" />
+    <link
+      rel="preload"
+      href="./assets/noto-serif-hebrew-700.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">דלגו לתוכן</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+      <div class="nav-wrap container">
+        <a class="brand" href="#top" aria-label="זיתא — לראש העמוד"
+          ><span class="brand-icon"
+            ><img
+              src="./assets/zayta-icon.png"
+              alt=""
+              width="44"
+              height="44" /></span
+          ><span>זיתא<small>מרחב ללימוד</small></span></a
+        >
+        <nav aria-label="ניווט בעמוד">
+          <a href="#experience">סביבת הלימוד</a
+          ><a href="#tools">כלים ליום שלכם</a
+          ><a href="#capabilities">כיווני הפיתוח</a>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="icon-button motion-toggle"
+            aria-label="עצור תנועה דקורטיבית"
+            aria-pressed="false"
+            title="עצירת תנועה"
+          >
+            <span data-icon="pause"></span></button
+          ><a class="nav-cta" href="#experience"
+            >בואו להכיר <span aria-hidden="true">↙</span></a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-halo" aria-hidden="true"></div>
+        <img
+          class="hero-art"
+          src="./assets/library-scene.svg"
+          alt=""
+          width="560"
+          height="560"
+        />
+        <div class="container hero-content">
+          <div class="eyebrow">
+            <span class="tiny-leaf" aria-hidden="true">✦</span> זיתא מתפתחת.
+            הצצה למרחב הלימוד שבדרך.
+          </div>
+          <h1 id="hero-title">
+            עולם של תורה.<br /><span>מרחב אחד ללימוד.</span>
+          </h1>
+          <p class="hero-copy">
+            ספר פתוח, מחשבה שמתפתחת, מקור שמוביל למקור.<br
+              class="desktop-break"
+            />
+            זיתא מחברת ספרייה, עיון וכלים אישיים לחוויית לימוד טבעית ונעימה.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#experience"
+              >גלו את הממשק <span data-icon="arrow"></span></a
+            ><a class="text-link" href="#gallery"
+              >לצילומי הממשק <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <p class="hero-demo-notice">
+            <b>תצוגת היכרות להמחשה — זיתא בפיתוח.</b> הצילומים מהגרסה המקומית.
+            הממשק והיכולות ממשיכים להתפתח; זו אינה רשימה סופית או אישור זמינות
+            של יכולות באתר.
+          </p>
+          <div class="hero-proof">
+            <span><span data-icon="globe"></span> מקוון, מכל מקום</span
+            ><span><span data-icon="book"></span> הטקסט במרכז</span
+            ><span><span data-icon="panels"></span> סביבת לימוד משלכם</span>
+          </div>
+        </div>
+
+        <div class="container preview-container" id="experience">
+          <div class="preview-heading">
+            <p>
+              <span class="status-dot" aria-hidden="true"></span> הממשק של זיתא,
+              מתוך האתר עצמו
+            </p>
+            <span>בחרו מסך, מכשיר ומראה לצפייה בצילום</span>
+          </div>
+          <div
+            class="interface-preview"
+            id="product-demo"
+            data-theme="light"
+            data-device="desktop"
+          >
+            <div class="interface-toolbar">
+              <span class="interface-label"
+                >צילומי זיתא המקומית <small>גרסה בפיתוח</small></span
+              >
+              <div
+                class="interface-view-tabs"
+                role="tablist"
+                aria-label="בחירת צילום מסך"
+              >
+                <button
+                  id="tab-reading"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="interface-screen"
+                  data-view="reading"
+                >
+                  <span data-icon="book"></span> קריאה
+                </button>
+                <button
+                  id="tab-home"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="interface-screen"
+                  data-view="home"
+                >
+                  <span data-icon="grid"></span> בית וכלים
+                </button>
+                <button
+                  id="tab-search"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="interface-screen"
+                  data-view="search"
+                >
+                  <span data-icon="search"></span> חיפוש
+                </button>
+              </div>
+              <div class="interface-controls">
+                <div
+                  class="interface-device"
+                  role="group"
+                  aria-label="בחירת מכשיר בצילום"
+                >
+                  <button data-device="desktop" aria-pressed="true">מחשב</button
+                  ><button data-device="mobile" aria-pressed="false">
+                    נייד
+                  </button>
+                </div>
+                <button id="demo-theme" aria-label="הצג צילום בתצוגה כהה">
+                  <span data-icon="moon"></span
+                  ><span class="theme-word">כהה</span>
+                </button>
+              </div>
+            </div>
+            <div
+              class="interface-screen"
+              id="interface-screen"
+              role="tabpanel"
+              aria-labelledby="tab-reading"
+              tabindex="0"
+            >
+              <button
+                id="interface-enlarge"
+                class="interface-enlarge"
+                aria-label="הגדלת צילום הקורא של זיתא"
+              >
+                <img
+                  id="interface-image"
+                  src="./assets/actual-desktop-reading-light.jpg"
+                  alt="צילום אמיתי של זיתא המקומית: קורא בראשית בתצוגה בהירה עם כרטיסיות, ספרייה ותוכן עניינים"
+                  width="1440"
+                  height="960"
+                  fetchpriority="high"
+                /><span class="interface-zoom" aria-hidden="true"
+                  >הגדלת הצילום ↗</span
+                >
+              </button>
+            </div>
+            <div class="interface-caption">
+              <span id="interface-description" role="status"
+                >קורא בראשית · מחשב · תצוגה בהירה</span
+              ><span
+                >צילום אמיתי מהגרסה המקומית בפיתוח · בחירת מסכים להמחשה</span
+              >
+            </div>
+          </div>
+
+          <div class="preview-footnote">
+            <span
+              >הספרים בצילומים הם המדגם הזמין בפיתוח, לא רשימת המאגר. בחירת מסך
+              מציגה צילום ואינה מפעילה יישום חי.</span
+            ><span>הממשק והיכולות ממשיכים להתפתח.</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="gallery-section section-space"
+        id="gallery"
+        aria-labelledby="gallery-title"
+      >
+        <div class="container">
+          <div class="gallery-heading reveal">
+            <div>
+              <span class="section-label">צילומים מהממשק האמיתי</span>
+              <h2 id="gallery-title">זיתא, כמו שהיא<br />על המסך.</h2>
+            </div>
+            <p>
+              <b>צילומים אמיתיים מהגרסה המקומית בפיתוח.</b> מסכי הבית, הקורא
+              והחיפוש צולמו באתר עצמו, במחשב ובנייד, במראה בהיר וכהה. אלו צילומי
+              מדגם מאושר — לא רשימת המאגר ולא מוצר מוגמר.
+            </p>
+          </div>
+          <div class="screenshot-gallery">
+            <figure class="gallery-shot gallery-shot-wide reveal">
+              <button
+                class="gallery-open"
+                data-gallery="0"
+                aria-label="הגדלת צילום הקורא של זיתא במחשב"
+              >
+                <span class="gallery-frame"
+                  ><img
+                    src="./assets/actual-desktop-reading-light.jpg"
+                    alt="צילום אמיתי של קורא בראשית בזיתא המקומית: כרטיסיות עליונות, ספרייה, תוכן עניינים וטקסט במדגם, בתצוגה בהירה"
+                    width="1440"
+                    height="960"
+                    loading="lazy"
+                  /><span class="gallery-zoom" aria-hidden="true">↗</span></span
+                >
+              </button>
+              <figcaption>
+                <span>01 / הקורא של זיתא במחשב</span
+                ><small>צילום הגרסה המקומית · בהיר</small>
+              </figcaption>
+            </figure>
+            <figure class="gallery-shot gallery-shot-phone reveal">
+              <button
+                class="gallery-open"
+                data-gallery="1"
+                aria-label="הגדלת צילום זיתא בנייד"
+              >
+                <span class="gallery-frame"
+                  ><img
+                    src="./assets/actual-mobile-reading-dark.jpg"
+                    alt="צילום אמיתי של קורא בראשית בזיתא המקומית במסך נייד ובתצוגה כהה, עם סרגל הניווט התחתון"
+                    width="390"
+                    height="884"
+                    loading="lazy"
+                  /><span class="gallery-zoom" aria-hidden="true">↗</span></span
+                >
+              </button>
+              <figcaption>
+                <span>02 / קריאה בנייד</span
+                ><small>צילום הגרסה המקומית · כהה</small>
+              </figcaption>
+            </figure>
+            <figure class="gallery-shot reveal">
+              <button
+                class="gallery-open"
+                data-gallery="2"
+                aria-label="הגדלת צילום החיפוש של זיתא"
+              >
+                <span class="gallery-frame"
+                  ><img
+                    src="./assets/actual-desktop-search-light.jpg"
+                    alt="צילום אמיתי של חיפוש המילה אור במדגם המאושר של זיתא, עם תוצאה מודגשת ומראה מקום"
+                    width="1440"
+                    height="960"
+                    loading="lazy"
+                  /><span class="gallery-zoom" aria-hidden="true">↗</span></span
+                >
+              </button>
+              <figcaption>
+                <span>03 / החיפוש מתוך האתר</span
+                ><small>צילום הגרסה המקומית · מדגם</small>
+              </figcaption>
+            </figure>
+            <figure class="gallery-shot reveal">
+              <button
+                class="gallery-open"
+                data-gallery="3"
+                aria-label="הגדלת צילום דף הבית במראה כהה"
+              >
+                <span class="gallery-frame"
+                  ><img
+                    src="./assets/actual-desktop-home-dark.jpg"
+                    alt="צילום אמיתי של דף הבית של זיתא בתצוגה כהה, עם חיפוש מרכזי, ספרייה וכרטיסי זמני היום לפי נתוני הצילום"
+                    width="1440"
+                    height="960"
+                    loading="lazy"
+                  /><span class="gallery-zoom" aria-hidden="true">↗</span></span
+                >
+              </button>
+              <figcaption>
+                <span>04 / הבית וזמני היום</span
+                ><small>צילום הגרסה המקומית · כהה</small>
+              </figcaption>
+            </figure>
+            <figure class="gallery-shot reveal">
+              <button
+                class="gallery-open"
+                data-gallery="4"
+                aria-label="הגדלת צילום הקורא במראה כהה"
+              >
+                <span class="gallery-frame"
+                  ><img
+                    src="./assets/actual-desktop-reading-dark.jpg"
+                    alt="צילום אמיתי של קורא בראשית בזיתא המקומית בתצוגה כהה, עם עץ הספרים ותוכן העניינים"
+                    width="1440"
+                    height="960"
+                    loading="lazy"
+                  /><span class="gallery-zoom" aria-hidden="true">↗</span></span
+                >
+              </button>
+              <figcaption>
+                <span>05 / אותו קורא, מראה כהה</span
+                ><small>צילום הגרסה המקומית · כהה</small>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="gallery-hint">
+            לחצו על צילום להגדלה ולעיון בכל 12 המסכים. הספרים והתוצאות בצילומים
+            הם מתוך מדגם מאושר בלבד; זמני היום הם לתאריך ולמיקום שבצילום, ואינם
+            מתעדכנים בזמן הצפייה.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="story-section section-space"
+        aria-labelledby="story-title"
+      >
+        <div class="container story-grid">
+          <div class="section-intro reveal">
+            <span class="section-label">בלי לעצור את המחשבה</span>
+            <h2 id="story-title">מקור אחד.<br />אינסוף כיוונים לעיון.</h2>
+            <p>
+              הפסוק, הפירוש, התרגום, המקור המצוטט. זיתא משאירה אותם קרובים — כדי
+              שהלימוד יישאר רצף אחד.
+            </p>
+            <a href="#experience" class="text-link"
+              >ראו את ממשק הקריאה <span aria-hidden="true">↖</span></a
+            >
+          </div>
+          <div class="connected-visual reveal">
+            <div class="connection-line line-one"></div>
+            <div class="connection-line line-two"></div>
+            <div class="connection-line line-three"></div>
+            <div class="source-note note-top">
+              <span data-icon="link"></span
+              ><span>אל המקור<small>עם הקשר מלא</small></span>
+            </div>
+            <div class="source-main">
+              <span class="source-label">הטקסט שבמרכז</span>
+              <p>״וַיְהִי אוֹר״</p>
+              <span class="source-reference">בראשית א, ג</span>
+              <div class="source-underline"></div>
+            </div>
+            <div class="source-note note-bottom">
+              <span data-icon="panels"></span
+              ><span>פירוש לצד פירוש<small>זווית חדשה לאותה שאלה</small></span>
+            </div>
+            <div class="source-note note-side">
+              <span data-icon="note"></span
+              ><span>מחשבה אישית<small>נשמרת ליד המקום</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="workflow-section section-space"
+        aria-labelledby="workflow-title"
+      >
+        <div class="container">
+          <div class="center-intro reveal">
+            <span class="section-label">סביבת לימוד אישית</span>
+            <h2 id="workflow-title">
+              אתם יודעים איך אתם לומדים.<br />המסך צריך להתאים לזה.
+            </h2>
+            <p>
+              עיון מסודר הוא עיון שבו הספרים, ההערות והמקומות החשובים נשארים
+              בהישג יד.
+            </p>
+          </div>
+          <div class="workflow-grid">
+            <article class="workflow-card reveal">
+              <div class="tabs-illustration" aria-hidden="true">
+                <span>סוגיה יומית</span
+                ><span class="floating-tab">מקורות לשיעור</span
+                ><span>לימוד אישי</span>
+              </div>
+              <span class="feature-number">01</span>
+              <h3>לכל לימוד, מרחב משלו</h3>
+              <p>
+                כרטיסיות ספרים וחיפושים, סביבות לימוד שמורות וחזרה למקום שבו
+                עצרתם.
+              </p>
+            </article>
+            <article class="workflow-card reveal">
+              <div class="notes-illustration" aria-hidden="true">
+                <span class="highlight-line"></span
+                ><span class="faux-text"></span
+                ><span class="faux-text short"></span>
+                <div><span data-icon="note"></span> מחשבה שכדאי לזכור</div>
+              </div>
+              <span class="feature-number">02</span>
+              <h3>המחשבות שלכם הן חלק מהספר</h3>
+              <p>
+                הדגשות, הערות וציטוטים עם מקור. מה שעולה בזמן הלימוד נשאר קשור
+                לטקסט.
+              </p>
+            </article>
+            <article class="workflow-card reveal">
+              <div class="saved-illustration" aria-hidden="true">
+                <div>
+                  <span data-icon="folder"></span> שיעור לשבת <span>↖</span>
+                </div>
+                <div>
+                  <span data-icon="bookmark"></span> מקומות שחוזרים אליהם
+                </div>
+                <div><span data-icon="history"></span> הלימוד האחרון שלי</div>
+              </div>
+              <span class="feature-number">03</span>
+              <h3>לאסוף. לסדר. לחזור.</h3>
+              <p>
+                מועדפים בתיקיות, היסטוריית קריאה, גיבוי ושחזור — תשתית נוחה
+                ללימוד מתמשך.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="daily-section section-space"
+        id="tools"
+        aria-labelledby="tools-title"
+      >
+        <div class="container daily-grid">
+          <div class="daily-copy reveal">
+            <span class="section-label">גם בין ספר לספר</span>
+            <h2 id="tools-title">
+              יום שלם של לימוד.<br /><em>כלים לרגע הנכון.</em>
+            </h2>
+            <p>
+              לוח עברי וזמני היום, מילון ומידות, מחזורי לימוד ושניים מקרא. גם
+              השמיים והזמן מקבלים מקום על שולחן הלימוד.
+            </p>
+            <div class="tool-switcher" role="tablist" aria-label="משפחות כלים">
+              <button role="tab" aria-selected="true" data-tool="daily">
+                לוח וזמנים</button
+              ><button role="tab" aria-selected="false" data-tool="study">
+                לימוד יומי</button
+              ><button role="tab" aria-selected="false" data-tool="world">
+                שמיים ומידות
+              </button>
+            </div>
+            <p class="tool-description" id="tool-description">
+              לוח עברי, מועדים וזמני היום לפי תאריך, מקום ושיטת חישוב.
+            </p>
+          </div>
+          <div class="orbit-visual reveal">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="orbit-core">
+              <span data-icon="sun"></span
+              ><span id="orbit-core-title">היום שלכם</span
+              ><small id="orbit-core-subtitle">במבט אחד</small>
+            </div>
+            <div class="orbit-tag tag-one">
+              <span data-icon="calendar"></span
+              ><span id="orbit-tag-one">לוח עברי</span>
+            </div>
+            <div class="orbit-tag tag-two">
+              <span data-icon="repeat"></span
+              ><span id="orbit-tag-two">הלימוד היומי</span>
+            </div>
+            <div class="orbit-tag tag-three">
+              <span data-icon="globe"></span
+              ><span id="orbit-tag-three">זמן ומקום</span>
+            </div>
+            <span class="orbit-star star-one">✦</span
+            ><span class="orbit-star star-two">✧</span
+            ><span class="orbit-star star-three">·</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="capabilities-section section-space"
+        id="capabilities"
+        aria-labelledby="capabilities-title"
+      >
+        <div class="container">
+          <div class="capabilities-heading reveal">
+            <div>
+              <span class="section-label">כיוונים להמשך</span>
+              <h2 id="capabilities-title">
+                עוד דרכים לחשוב<br />על מרחב הלימוד שלכם.
+              </h2>
+            </div>
+            <p>
+              רעיונות ומשפחות יכולות שנבחנות ומפותחות.<br />התמונה ממשיכה
+              להשתנות עם העבודה על האתר.
+            </p>
+          </div>
+          <div
+            class="capability-filters"
+            role="group"
+            aria-label="סינון יכולות"
+          >
+            <button class="selected" aria-pressed="true" data-filter="all">
+              הכול</button
+            ><button aria-pressed="false" data-filter="library">
+              ספרייה ועיון</button
+            ><button aria-pressed="false" data-filter="search">
+              חיפוש וניווט</button
+            ><button aria-pressed="false" data-filter="personal">
+              המרחב האישי</button
+            ><button aria-pressed="false" data-filter="tools">
+              כלים ותצוגה
+            </button>
+          </div>
+          <div class="capability-grid" id="capability-grid"></div>
+          <noscript
+            ><p>
+              ספרייה ומחברים, חיפוש והפניות, פירושים ותרגומים, כרטיסיות וסביבות,
+              הערות ומועדפים, לוח וזמנים, מילון ומידות, כלי אסטרונומיה וגיבויים.
+            </p></noscript
+          >
+          <div class="capabilities-note">
+            <span data-icon="info"></span>
+            <p>
+              ההדמיות והתיאורים בעמוד הם להמחשה בלבד. היכולות והממשק ממשיכים
+              להתפתח, וזו אינה רשימה סופית או אישור זמינות. יכולות תלויות תוספים
+              וחיבורים חיצוניים, ובהן חיפוש סמנטי וגיבוי לענן, כפופות להשלמה
+              ולתנאי השירות המתאימים.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="questions-section section-space"
+        aria-labelledby="questions-title"
+      >
+        <div class="container questions-grid">
+          <div class="reveal">
+            <span class="section-label">טוב לדעת</span>
+            <h2 id="questions-title">כמה שאלות<br />לפני שפותחים ספר.</h2>
+            <img
+              class="question-art"
+              src="./assets/open-book.svg"
+              alt="איור מקורי של ספר פתוח וענף זית"
+              width="310"
+              height="200"
+              loading="lazy"
+            />
+          </div>
+          <div class="questions-list reveal">
+            <details>
+              <summary>
+                מה הקשר בין זיתא לזית?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                זיתא היא יוזמת ווב עצמאית המבוססת על הקוד הפתוח והטכנולוגיות של
+                זית. זית היא תוכנת המקור; זיתא אינה מוצר רשמי שלה ואינה מופעלת
+                מטעם מפתח זית.
+              </p>
+            </details>
+            <details>
+              <summary>
+                צריך להוריד ספרייה למחשב?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                הכיוון של זיתא הוא אתר מקוון: נכנסים בדפדפן וקוראים. הספרים
+                והחיפוש מוגשים מהשרת, ואין דרישה להוריד את כל המאגר לכל מכשיר.
+              </p>
+            </details>
+            <details>
+              <summary>
+                מה רואים במסכים שבעמוד?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                צילומים אמיתיים של מסכי הבית, הקריאה והחיפוש מתוך הגרסה המקומית
+                של זיתא, על מדגם מאושר. אפשר לבחור צילום ממחשב או מנייד, בהיר או
+                כהה, ולהגדיל אותו. הבורר מציג צילומים ואינו מפעיל את היישום.
+                הממשק והיכולות ממשיכים להתפתח; אין כאן רשימה סופית, אישור זמינות
+                או רשימה של כל הספרים במאגר.
+              </p>
+            </details>
+            <details>
+              <summary>
+                ומה עם המידע האישי שלי?<span aria-hidden="true">+</span>
+              </summary>
+              <p>
+                מועדפים, הערות וסביבות לימוד הם חלק מהמרחב האישי. גיבוי ושחזור
+                נועדו לאפשר שליטה במידע. פרטי השמירה והחיבורים של הגרסה הציבורית
+                יוצגו במפורש עם פתיחתה.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <div class="container closing-content reveal">
+          <img
+            src="./assets/zayta-icon.png"
+            alt=""
+            width="66"
+            height="66"
+            loading="lazy"
+          /><span class="section-label">זיתא</span>
+          <h2 id="closing-title">עוד ספר נפתח.<br />עוד מחשבה מתבהרת.</h2>
+          <p>מרחב מקוון, עברי וטבעי — ללימוד בדרך שלכם.</p>
+          <div class="closing-actions">
+            <a href="#experience" class="button button-gold"
+              >חזרו לסביבת הלימוד <span data-icon="arrow"></span></a
+            ><button class="button button-outline" id="share-page">
+              שתפו את זיתא <span data-icon="share"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a class="brand" href="#top"
+            ><span class="brand-icon"
+              ><img
+                src="./assets/zayta-icon.png"
+                alt=""
+                width="38"
+                height="38" /></span
+            ><span>זיתא<small>מרחב ללימוד</small></span></a
+          >
+          <p>
+            פרויקט עצמאי המבוסס על הקוד הפתוח של זית,<br />מאת אליהו גמבש
+            והתורמים.
+          </p>
+          <div>
+            <button type="button" data-about>אודות וקרדיטים</button
+            ><a data-source-link href="./source.zip">קוד המקור של עמוד התדמית</a
+            ><a href="./SOURCES.md">מקורות ונכסים</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            זיתא אינה מוצר רשמי של זית. מפתח זית אינו אחראי לפיתוח האתר,
+            להפעלתו, לתכניו או לתמיכה בו.
+          </p>
+          <a
+            href="https://zayitapp.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            dir="ltr"
+            >Powered by the technologies that drive Zayit —
+            https://zayitapp.com/</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="about-dialog" aria-labelledby="about-title">
+      <button class="dialog-close icon-button" aria-label="סגור אודות">
+        <span data-icon="close"></span></button
+      ><img
+        src="./assets/zayta-approved.png"
+        alt="הלוגו המאושר של זיתא: שלוש שדרות ספרים וענף זית"
+        width="355"
+        height="178"
+        loading="lazy"
+      />
+      <h2 id="about-title">זיתא — מרחב ללימוד</h2>
+      <p>
+        זיתא הוא פרויקט עצמאי המבוסס על הקוד הפתוח של זית, מאת אליהו גמבש
+        והתורמים. האתר אינו מוצר רשמי של זית ואינו מופעל מטעם המפתח המקורי. מפתח
+        זית אינו אחראי לפיתוח האתר, להפעלתו, לתכנים המוגשים בו או לתמיכה בו.
+        פניות בנושא זיתא יש להפנות למתחזקי זיתא.
+      </p>
+      <p>
+        עמוד ההיכרות מציג צילומים אמיתיים של זיתא המקומית בפיתוח, מתוך מדגם
+        מאושר בלבד. הוא אינו מפעיל את היישום או מתחבר למאגר. הממשק והיכולות
+        ממשיכים להתפתח ואינם רשימה סופית או אישור זמינות. לא נכללו כאן מאגר פרטי
+        או פרטים אישיים.
+      </p>
+      <div class="dialog-links">
+        <a data-source-link href="./source.zip">קוד המקור של עמוד התדמית</a
+        ><a
+          href="https://github.com/kdroidFilter/Zayit"
+          target="_blank"
+          rel="noopener noreferrer"
+          >פרויקט זית</a
+        ><a href="./SOURCES.md">רישיונות ומקורות</a>
+      </div>
+      <p class="dialog-credit" dir="ltr">
+        <a
+          href="https://zayitapp.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Powered by the technologies that drive Zayit —
+          https://zayitapp.com/</a
+        >
+      </p>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
